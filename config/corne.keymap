@@ -12,6 +12,7 @@
     bindings = <&kp>, <&kp>;
 
     flavor = "tap-preferred";
+    tapping-term-ms = <300>;
 };
 
 / {
